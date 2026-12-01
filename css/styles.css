@@ -236,6 +236,14 @@ fieldset {
   border-style: none;
 }
 
+#honey-pot {
+  position: absolute;
+  right: 100%;
+  opacity: 0;
+}
+
+/* hamburguesa */
+
 .hamburger {
   display: none;
   flex-direction: column;
@@ -265,6 +273,7 @@ fieldset {
   transform: translateY(calc(-1 * var(--spacing-xs))) rotate(-45deg);
 }
 
+/* Skills */
 #skills-container,
 #cheatsheets-container {
   display: flex;
