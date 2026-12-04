@@ -1,7 +1,7 @@
 // Header
 const header = `
 <header>
- <nav>
+ <nav class="header-nav">
         <a href="index.html" class="logo">
           <strong>ER</strong>
         </a>
@@ -56,10 +56,10 @@ const header = `
             <a href="about.html">About</a>
           </li>
           <li>
-            <a href="#skills">Skills</a>
+            <a href="index.html#skills">Skills</a>
           </li>
           <li>
-            <a href="#cheatsheets">Cheatsheets</a>
+            <a href="index.html#cheatsheets">Cheatsheets</a>
           </li>
           <li>
             <a href="#recursos">Recursos</a>
@@ -86,6 +86,7 @@ const header = `
 const footer = `
 <footer class="footer">
   <p>&copy; 2026 Eduardo Ramos - Fullstack Developer student &amp; QA Tester</p>
+  <p>Hecho con <span class="heart">❤</span> por Eduardo Ramos</p>
 </footer>
 `;
 
