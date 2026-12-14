@@ -62,7 +62,7 @@ const header = `
             <a href="index.html#cheatsheets">Cheatsheets</a>
           </li>
           <li>
-            <a href="#recursos">Recursos</a>
+            <a href="recursos.html#recursos">Recursos</a>
           </li>
           <li>
             <a href="contacto.html">Contacto</a>
