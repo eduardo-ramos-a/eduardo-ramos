@@ -27,6 +27,7 @@
   --spacing-md: 24px;
   --spacing-lg: 70px;
   --header-height: 70px;
+  --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
@@ -83,6 +84,7 @@ header {
   font-weight: var(--font-medium);
   transition: all var(--transition-base);
   display: flex;
+  align-items: center;
   gap: var(--spacing-md);
   padding: var(--spacing-sm);
 }
@@ -187,6 +189,11 @@ footer {
   color: red;
   font-size: var(--fs-xl);
   animation: heartbeat 1.5s infinite;
+}
+
+.page-icon {
+  width: 40px;
+  height: 40px;
 }
 
 /* Animación heartbeat */
@@ -737,4 +744,47 @@ body.dark-mode .cs-card {
 .resource-card:hover {
   box-shadow: var(--shadow-xl);
   transform: translateY(-14px);
+}
+
+/* Weather Widget */
+.weather-item {
+}
+
+.weather-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  background-color: rgba(179, 187, 192, 0.1);
+  padding: var(--spacing-xxs) var(--spacing-xxs);
+  border-radius: var(--radius-xs);
+  transition: all var(--transition-base);
+}
+.weather {
+  display: flex;
+}
+
+.weather-widget:hover {
+  background-color: rgba(81, 226, 108, 0.15);
+}
+
+.weather-top {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.weather-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.weather-temp {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.weather-city {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
 }

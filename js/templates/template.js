@@ -67,6 +67,9 @@ const header = `
           <li>
             <a href="contacto.html">Contacto</a>
           </li>
+          <li class="weather-item">
+            <div class="weather"></div>
+          </li>
         </ul>
 
         <button
@@ -90,4 +93,14 @@ const footer = `
 </footer>
 `;
 
-export { header, footer };
+//icon
+const icon = `   
+        <link
+          rel="icon"
+          href="https://res.cloudinary.com/imgxivac/image/upload/v1797344144/F52AF843-659A-4213-970D-87A17B8E534D_1_201_a.jpg"
+          type="image/x-icon"
+          class="page-icon"
+        />
+`;
+
+export { header, footer, icon };

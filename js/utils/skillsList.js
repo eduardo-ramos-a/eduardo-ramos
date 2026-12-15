@@ -12,7 +12,7 @@ const getSkills = () => {
       (skill) =>
         `<article class="skill-card">
       <div class="skill-icon">
-        <img src="${skill.icon}" alt="${skill.name}" width="48" height="48">
+        <img src="${skill.icon}" alt="${skill.name}">
       </div>
       <h3>${skill.name}</h3>
       <p class="skill-level">${skill.level}</p>
