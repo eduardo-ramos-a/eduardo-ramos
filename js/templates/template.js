@@ -1,7 +1,7 @@
 // Header
 const header = `
 <header>
- <nav>
+ <nav class="header-nav">
         <a href="index.html" class="logo">
           <strong>ER</strong>
         </a>
@@ -56,16 +56,22 @@ const header = `
             <a href="about.html">About</a>
           </li>
           <li>
-            <a href="#skills">Skills</a>
+            <a href="index.html#skills">Skills</a>
           </li>
           <li>
-            <a href="#cheatsheets">Cheatsheets</a>
+            <a href="index.html#cheatsheets">Cheatsheets</a>
           </li>
           <li>
-            <a href="#recursos">Recursos</a>
+            <a href="recursos.html#recursos">Recursos</a>
+          </li>
+          <li>
+            <a href="index.html#projects">Proyectos</a>
           </li>
           <li>
             <a href="contacto.html">Contacto</a>
+          </li>
+          <li class="weather-item">
+            <div class="weather"></div>
           </li>
         </ul>
 
@@ -74,9 +80,9 @@ const header = `
           class="hamburger"
           aria-label="Menú de navegación"
         >
-          <span></span>
-          <span></span>
-          <span></span>
+          <span class="bun-1"></span>
+          <span class="pattie"></span>
+          <span class="bun-2"></span>
         </button>
       </nav>
 </header>
@@ -86,7 +92,18 @@ const header = `
 const footer = `
 <footer class="footer">
   <p>&copy; 2026 Eduardo Ramos - Fullstack Developer student &amp; QA Tester</p>
+  <p>Hecho con <span class="heart">❤</span> por Eduardo Ramos</p>
 </footer>
 `;
 
-export { header, footer };
+//icon
+const icon = `   
+        <link
+          rel="icon"
+          href="https://res.cloudinary.com/imgxivac/image/upload/v1797344144/F52AF843-659A-4213-970D-87A17B8E534D_1_201_a.jpg"
+          type="image/x-icon"
+          class="page-icon"
+        />
+`;
+
+export { header, footer, icon };
