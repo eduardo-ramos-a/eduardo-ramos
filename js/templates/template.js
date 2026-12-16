@@ -65,6 +65,9 @@ const header = `
             <a href="recursos.html#recursos">Recursos</a>
           </li>
           <li>
+            <a href="index.html#projects">Proyectos</a>
+          </li>
+          <li>
             <a href="contacto.html">Contacto</a>
           </li>
           <li class="weather-item">
@@ -77,9 +80,9 @@ const header = `
           class="hamburger"
           aria-label="Menú de navegación"
         >
-          <span></span>
-          <span></span>
-          <span></span>
+          <span class="bun-1"></span>
+          <span class="pattie"></span>
+          <span class="bun-2"></span>
         </button>
       </nav>
 </header>
